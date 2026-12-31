@@ -1,0 +1,10 @@
+# CET generated user config & logs
+config.json
+*.log
+
+# Archives & OS files
+*.zip
+*.7z
+*.rar
+.DS_Store
+Thumbs.db
