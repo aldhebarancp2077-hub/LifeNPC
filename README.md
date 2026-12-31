@@ -1,9 +1,9 @@
 # LifeNPC — Dynamic NPC Reactions & Collisions
 
-![Game](https://shields.io)
-![Version](https://shields.io)
-![Languages](https://shields.io)
-![Author](https://shields.io)
+![Game](https://img.shields.io/badge/Game-Cyberpunk%202077%20(2.3%2B)-fcee0a?style=flat-square)
+![Version](https://img.shields.io/badge/Version-1.0.6-00f0ff?style=flat-square)
+![Languages](https://img.shields.io/badge/Languages-17%20Built--In-ff003c?style=flat-square)
+![Author](https://img.shields.io/badge/Author-AldheBaran-blueviolet?style=flat-square)
 
 **LifeNPC** makes Night City's streets feel more alive by giving pedestrians real-time reactions, head/eye tracking, voice lines, and physical bump collisions when V walks near them—without disrupting quests, vendors, or NCPD behavior.
 
